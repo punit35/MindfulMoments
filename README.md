@@ -82,9 +82,9 @@ npm (included with Node.js)
 
 
 
-git clone https://github.com/kusum082006/AtherFund.git
+git clone https://github.com/punit35/MindfulMoments.git
 
-cd AtherFund
+cd MindfulMoments
 
 
 
